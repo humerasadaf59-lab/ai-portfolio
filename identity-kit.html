@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Identity Kit — Umaira Sadaf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --main:#1C3B26;
+    --text:#1A1F1C;
+    --bg:#FAF7F0;
+    --accent:#E8B44A;
+    --line:rgba(26,31,28,0.12);
+    --maxw:760px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    padding:70px 24px 100px;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;}
+  h1,h2{font-family:'Fraunces',serif;margin:0;color:var(--main);}
+  .eyebrow{
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--main);
+    opacity:0.65;
+    margin-bottom:14px;
+  }
+
+  /* HERO / LOGO */
+  .hero{text-align:center;padding-bottom:60px;border-bottom:1px solid var(--line);margin-bottom:60px;}
+  .mono{
+    width:88px;height:88px;
+    background:var(--main);
+    border-radius:20px;
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 26px;
+  }
+  .mono span{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:34px;
+    color:var(--bg);
+    letter-spacing:-0.02em;
+  }
+  .hero h1{font-size:32px;font-weight:600;}
+  .hero p{color:var(--text);opacity:0.6;font-size:15px;margin-top:8px;}
+
+  section{margin-bottom:56px;}
+  .section-label{
+    font-size:12px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--main);
+    opacity:0.7;
+    margin-bottom:18px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .section-label::after{content:"";flex:1;height:1px;background:var(--line);}
+
+  /* TYPE */
+  .type-sample{margin-bottom:26px;}
+  .type-sample .name{font-size:13px;color:var(--text);opacity:0.55;margin-bottom:6px;font-family:'Inter',sans-serif;}
+  .type-sample .demo-h{font-family:'Fraunces',serif;font-size:38px;font-weight:600;color:var(--text);}
+  .type-sample .demo-b{font-family:'Inter',sans-serif;font-size:17px;color:var(--text);max-width:52ch;}
+
+  /* PALETTE */
+  .swatch-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+  .swatch{border-radius:10px;overflow:hidden;border:1px solid var(--line);}
+  .swatch .fill{height:78px;}
+  .swatch .info{padding:10px 12px;background:#fff;}
+  .swatch .role{font-size:12px;font-weight:600;color:var(--text);}
+  .swatch .hex{font-size:12px;color:var(--text);opacity:0.55;font-family:'Inter',sans-serif;margin-top:2px;}
+
+  /* LOGO SIZES */
+  .logo-row{display:flex;align-items:flex-end;gap:28px;}
+  .logo-item{text-align:center;}
+  .logo-item .cap{font-size:12px;color:var(--text);opacity:0.55;margin-top:8px;}
+  .lg-1{width:96px;height:96px;border-radius:22px;}
+  .lg-2{width:56px;height:56px;border-radius:14px;}
+  .lg-3{width:32px;height:32px;border-radius:8px;}
+  .lg-box{background:var(--main);display:flex;align-items:center;justify-content:center;}
+  .lg-box.lg-1 span{font-size:38px;}
+  .lg-box.lg-2 span{font-size:22px;}
+  .lg-box.lg-3 span{font-size:13px;}
+  .lg-box span{font-family:'Fraunces',serif;font-weight:600;color:var(--bg);}
+
+  /* STYLE NOTE */
+  .style-note{
+    background:#fff;
+    border:1px solid var(--line);
+    border-left:4px solid var(--accent);
+    border-radius:6px;
+    padding:22px 26px;
+  }
+  .style-note p{margin:0 0 8px;font-size:16px;}
+  .style-note p:last-child{margin-bottom:0;font-style:italic;color:var(--text);opacity:0.75;}
+  .style-note .hex-inline{font-family:'Inter',sans-serif;font-weight:600;color:var(--main);}
+
+  footer{text-align:center;font-size:12px;color:var(--text);opacity:0.45;margin-top:70px;}
+
+  @media (max-width:600px){
+    .swatch-row{grid-template-columns:repeat(2,1fr);}
+    .type-sample .demo-h{font-size:30px;}
+    .logo-row{gap:18px;}
+  }
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="mono"><span>US</span></div>
+    <h1>Identity Kit</h1>
+    <p>Umaira Sadaf — General AI Fluency Track</p>
+  </div>
+
+  <section>
+    <div class="section-label">Type</div>
+    <div class="type-sample">
+      <div class="name">Heading — Fraunces</div>
+      <div class="demo-h">Direct, practical, no fluff.</div>
+    </div>
+    <div class="type-sample">
+      <div class="name">Body — Inter</div>
+      <div class="demo-b">Used for paragraphs, labels, and everything a reader moves through quickly. Pairs with Fraunces so headings carry warmth and body text stays clear.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">Palette</div>
+    <div class="swatch-row">
+      <div class="swatch">
+        <div class="fill" style="background:#1C3B26;"></div>
+        <div class="info"><div class="role">Main</div><div class="hex">#1C3B26</div></div>
+      </div>
+      <div class="swatch">
+        <div class="fill" style="background:#1A1F1C;"></div>
+        <div class="info"><div class="role">Text</div><div class="hex">#1A1F1C</div></div>
+      </div>
+      <div class="swatch">
+        <div class="fill" style="background:#FAF7F0;border-bottom:1px solid rgba(0,0,0,0.08);"></div>
+        <div class="info"><div class="role">Background</div><div class="hex">#FAF7F0</div></div>
+      </div>
+      <div class="swatch">
+        <div class="fill" style="background:#E8B44A;"></div>
+        <div class="info"><div class="role">Accent</div><div class="hex">#E8B44A</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">Logo / Favicon</div>
+    <div class="logo-row">
+      <div class="logo-item">
+        <div class="lg-box lg-1"><span>US</span></div>
+        <div class="cap">128px</div>
+      </div>
+      <div class="logo-item">
+        <div class="lg-box lg-2"><span>US</span></div>
+        <div class="cap">56px</div>
+      </div>
+      <div class="logo-item">
+        <div class="lg-box lg-3"><span>US</span></div>
+        <div class="cap">32px favicon</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">Style Note</div>
+    <div class="style-note">
+      <p>Fraunces for headings, Inter for body. <span class="hex-inline">#1C3B26</span> main, <span class="hex-inline">#E8B44A</span> the only accent, on <span class="hex-inline">#FAF7F0</span>.</p>
+      <p>Calm and grounded — like something growing deliberately, not chasing trends.</p>
+    </div>
+  </section>
+
+  <footer>Add this style note to your Claude Project as a standing instruction so every future build inherits it.</footer>
+
+</div>
+</body>
+</html>
